@@ -10,7 +10,7 @@ Welcome to the STAGO wiki!
 ### 💡 혼자하는 회의
 날짜 | 주제 | 회의록
 -- | -- | --
-24-10-28 | 앱 설정 및 API 신청 | [1차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-18)
+24-10-28 | 프로젝트 정의 및 API 확인 | [1차 회의](https://github.com/ohdair/STAGO/wiki/24-10-28)
 
 
 
