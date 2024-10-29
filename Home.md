@@ -11,7 +11,7 @@ Welcome to the STAGO wiki!
 날짜 | 주제 | 회의록
 -- | -- | --
 24-10-28 | 프로젝트 정의 및 API 확인 | [1차 회의](https://github.com/ohdair/STAGO/wiki/24%E2%80%9010%E2%80%9028)
-
+24-10-29 | 기능 명세서 작성| [2차 회의](https://github.com/ohdair/STAGO/wiki/24%E2%80%9010%E2%80%9029)
 
 
 ### 💡 버그 리포트
