@@ -9,7 +9,7 @@ Welcome to the STAGO wiki!
 
 ### 💡 혼자하는 회의
 날짜 | 주제 | 회의록
--- | -- | --
+-- | -- | :--:
 24-10-28 | 프로젝트 정의 및 API 확인 | [1차 회의](https://github.com/ohdair/STAGO/wiki/24%E2%80%9010%E2%80%9028)
 24-10-29 | 기능 명세서 작성| [2차 회의](https://github.com/ohdair/STAGO/wiki/24%E2%80%9010%E2%80%9029)
 24-10-30 | 기획서 초안 작성 | [3, 4차 회의](https://github.com/ohdair/STAGO/wiki/24%E2%80%9010%E2%80%9030)
